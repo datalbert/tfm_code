@@ -1,0 +1,57 @@
+{
+  "escenario": "elayach",
+  "parametros": {
+    "N_T": 64,
+    "N_R": 16,
+    "N_RF": 4,
+    "N_S": [
+      1,
+      2
+    ],
+    "N_CL": 8,
+    "N_RAY": 10,
+    "C_ASD_deg": 7.5,
+    "C_ASA_deg": 7.5,
+    "SECTOR_TX_deg": 60.0,
+    "DICCIONARIO": "rejilla",
+    "G_REJILLA": 128,
+    "SNR_dB": [
+      -40,
+      -35,
+      -30,
+      -25,
+      -20,
+      -15,
+      -10,
+      -5,
+      0
+    ],
+    "N_MC": 200,
+    "SEMILLA": 1
+  },
+  "equipo": {
+    "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "procesador": "arm",
+    "maquina": "arm64",
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "hilos": "1"
+  },
+  "tiempo_cronometrado": "SVD (f_opt) + OMP; fuera: canal, diccionario, F_RF@F_BB, SE",
+  "resultados": {
+    "Ns=1": {
+      "tiempo_medio_ms": 0.29640962020494044,
+      "SE_0dB_optimo": 8.350335302162627,
+      "SE_0dB_OMP": 7.921080285946313,
+      "SE_0dB_beam": 7.25469759056669,
+      "OMP_sobre_optimo_pct": 94.85942778722739
+    },
+    "Ns=2": {
+      "tiempo_medio_ms": 0.3109124951879494,
+      "SE_0dB_optimo": 13.924595156756187,
+      "SE_0dB_OMP": 12.556219539038976,
+      "SE_0dB_beam": 9.020130512811905,
+      "OMP_sobre_optimo_pct": 90.17295941237273
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "escenario": "3gpp",
+  "parametros": {
+    "N_T": 64,
+    "N_R": 16,
+    "N_RF": 4,
+    "N_S": [
+      1,
+      2
+    ],
+    "N_CL": 19,
+    "N_RAY": 20,
+    "C_ASD_deg": 10.0,
+    "C_ASA_deg": 22.0,
+    "SECTOR_TX_deg": 120.0,
+    "DICCIONARIO": "rejilla",
+    "G_REJILLA": 128,
+    "SNR_dB": [
+      -40,
+      -35,
+      -30,
+      -25,
+      -20,
+      -15,
+      -10,
+      -5,
+      0
+    ],
+    "N_MC": 200,
+    "SEMILLA": 1,
+    "FC_GHz": 28.0,
+    "fuente": "3GPP TR 38.901 V19.5.0, UMi-SC NLOS, Tabla 7.5-6"
+  },
+  "equipo": {
+    "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "procesador": "arm",
+    "maquina": "arm64",
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "hilos": "1"
+  },
+  "tiempo_cronometrado": "SVD (f_opt) + OMP; fuera: canal, diccionario, F_RF@F_BB, SE",
+  "resultados": {
+    "Ns=1": {
+      "tiempo_medio_ms": 0.30156520020682365,
+      "SE_0dB_optimo": 8.195238249567222,
+      "SE_0dB_OMP": 7.062983637968618,
+      "SE_0dB_beam": 6.355703499189889,
+      "OMP_sobre_optimo_pct": 86.18399395943862
+    },
+    "Ns=2": {
+      "tiempo_medio_ms": 0.3166435308230575,
+      "SE_0dB_optimo": 13.620755514659534,
+      "SE_0dB_OMP": 10.552270275807468,
+      "SE_0dB_beam": 9.147072024718254,
+      "OMP_sobre_optimo_pct": 77.47198945352507
+    }
+  }
+}
